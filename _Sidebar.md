@@ -14,4 +14,6 @@
 
 ## 3. 常见问题解决方案
 
-### 3.1 [[IJK编译报错|https://github.com/ksvc/LQA_iOS/wiki/dy]] 
+### 3.1 [[IJK编译报错|https://github.com/ksvc/LQA_iOS/wiki/dy]]
+
+### 3.2 [[收不到事件|https://github.com/ksvc/LQA_iOS/wiki/error_receive]] 
