@@ -10,6 +10,6 @@
 
 ### 2.1 [[demo说明|https://github.com/ksvc/LQA_iOS/wiki/demo]] 
 
-## 3. IJK编译报错
+## 3. 错误解决方案
 
-### 3.1 [[demo说明|https://github.com/ksvc/LQA_iOS/wiki/dy]] 
+### 3.1 [[IJK编译报错|https://github.com/ksvc/LQA_iOS/wiki/dy]] 
